@@ -29,7 +29,7 @@ const resources = {
         "exp_2_puesto": "Especialista de Cuenta",
         "exp_2_fecha": "Feb 2023 - Jun 2024",
         "exp_2_empresa": "FASTENAL — Veracruz, Ver.",
-        "exp_2_desc": "• Ascenso en 6 meses; supervisión directa de 1 miembro del equipo y gestión de prioridades operativas.\n\n• Manejo del ciclo comercial B2B completo: cotizaciones, órdenes de compra, logística y soporte postventa.\n\n• Evaluación de viabilidad y cumplimiento aduanero para importaciones desde EE. UU.\n\n• Conciliación de facturación de crédito por $30,000 USD mensuales en promedio, sin discrepancias.\n\n• Control de inventario en SAP y Oracle ERP, con generación de reportes KPI en Excel. \n\n• Gestión del ciclo completo Order to Cash (O2C) y operaciones de compras, coordinando de manera transversal con TI y Contabilidad",
+        "exp_2_desc": "• Ascenso en 6 meses; supervisión directa de 1 miembro del equipo y gestión de prioridades operativas.\n\n• Manejo del ciclo comercial B2B completo: cotizaciones, órdenes de compra, logística y soporte postventa.\n\n• Evaluación de viabilidad y cumplimiento aduanero para importaciones desde EE. UU.\n\n• Conciliación de facturación de crédito por $30,000 USD mensuales en promedio, sin discrepancias.\n\n• Control de inventario en SAP y Oracle ERP, con generación de reportes KPI en Excel. \n\n• Gestión del ciclo completo Order to Cash (O2C) y operaciones de compras, coordinando de manera transversal con TI y Contabilidad.",
         
         "exp_3_puesto": "Practicante de Planeación Operativa",
         "exp_3_fecha": "Jul 2022 - Feb 2023",
