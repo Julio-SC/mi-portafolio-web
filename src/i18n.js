@@ -29,7 +29,7 @@ const resources = {
         "exp_2_puesto": "Especialista de Cuenta",
         "exp_2_fecha": "Feb 2023 - Jun 2024",
         "exp_2_empresa": "FASTENAL — Veracruz, Ver.",
-        "exp_2_desc": "• Ascenso en 6 meses; supervisión directa de 1 miembro del equipo y gestión de prioridades operativas.\n\n• Manejo del ciclo comercial B2B completo: cotizaciones, órdenes de compra, logística y soporte postventa.\n\n• Evaluación de viabilidad y cumplimiento aduanero para importaciones desde EE. UU.\n\n• Conciliación de facturación de crédito por $70,000 USD mensuales en promedio, sin discrepancias.\n\n• Control de inventario en SAP y Oracle ERP, con generación de reportes KPI en Excel.",
+        "exp_2_desc": "• Ascenso en 6 meses; supervisión directa de 1 miembro del equipo y gestión de prioridades operativas.\n\n• Manejo del ciclo comercial B2B completo: cotizaciones, órdenes de compra, logística y soporte postventa.\n\n• Evaluación de viabilidad y cumplimiento aduanero para importaciones desde EE. UU.\n\n• Conciliación de facturación de crédito por $30,000 USD mensuales en promedio, sin discrepancias.\n\n• Control de inventario en SAP y Oracle ERP, con generación de reportes KPI en Excel. \n\n• Gestión del ciclo completo Order to Cash (O2C) y operaciones de compras, coordinando de manera transversal con TI y Contabilidad",
         
         "exp_3_puesto": "Practicante de Planeación Operativa",
         "exp_3_fecha": "Jul 2022 - Feb 2023",
@@ -102,7 +102,7 @@ const resources = {
         "exp_2_puesto": "Account Specialist",
         "exp_2_fecha": "Feb 2023 - Jun 2024",
         "exp_2_empresa": "FASTENAL — Veracruz, Ver.",
-        "exp_2_desc": "• Promoted within 6 months; directly supervised 1 team member and set daily operational priorities.\n\n• Managed the full B2B commercial cycle: custom quoting, PO processing, logistics, and post-sales support.\n\n• Assessed regulatory and customs compliance for US imports.\n\n• Reconciled high-volume credit billing averaging $70k USD monthly.\n\n• Monitored inventory via SAP/Oracle ERP and built KPI reports in Excel.",
+        "exp_2_desc": "• Promoted within 6 months; directly supervised 1 team member and set daily operational priorities.\n\n• Managed the full B2B commercial cycle: custom quoting, PO processing, logistics, and post-sales support.\n\n• Assessed regulatory and customs compliance for US imports.\n\n• Reconciled high-volume credit billing averaging $70k USD monthly.\n\n• Monitored inventory via SAP/Oracle ERP and built KPI reports in Excel. \n\n• Managed the full Order to Cash (O2C) cycle and procurement operations, coordinating cross-functionally with IT and Accounting.",
         
         "exp_3_puesto": "Operational Planning Intern",
         "exp_3_fecha": "Jul 2022 - Feb 2023",
