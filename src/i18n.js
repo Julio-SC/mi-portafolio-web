@@ -16,7 +16,7 @@ const resources = {
       
       "sobre_mi_titulo": "Conoce más sobre mí",
       "sobre_mi_obj_titulo": "Objetivo Profesional",
-      "sobre_mi_obj_desc": "Busco aportar valor en áreas administrativas, comerciales o de marketing dentro de una empresa sólida. Me apasiona contribuir activamente a la mejora de procesos, la ejecución de estrategias logísticas y el fortalecimiento de relaciones comerciales para impulsar el crecimiento corporativo.",
+      "sobre_mi_obj_desc": "Licenciado en Comercio Internacional con experiencia en operaciones comerciales B2B, ciclo completo Order to Cash (O2C), compras, control de inventarios y cumplimiento aduanal. Sólido manejo de sistemas SAP, Oracle y Excel avanzado para conciliación financiera y generación de KPIs ejecutivos. Complemento mi perfil operativo con formación en Desarrollo Web en Canadá, lo que me permite colaborar eficazmente con equipos de TI, optimizar flujos en ERP y estructurar información orientada a resultados.",
       "sobre_mi_pers_titulo": "A nivel personal...",
       "sobre_mi_pers_desc": "Soy una persona amigable y curiosa a la que le encanta explorar, hacer senderismo al aire libre e intentar cosas nuevas. En mi tiempo libre, disfruto mucho salir a correr y mantenerme activo en el gimnasio, escuchar buena música (¡y participar en el karaoke!), ver películas de terror y jugar videojuegos, con una gran afición por los títulos de survival horror y las partidas multijugador.",
       
@@ -49,8 +49,10 @@ const resources = {
       "edu_titulo": "Formación Académica",
       "edu_1_grado": "Diploma en Web Development",
       "edu_1_escuela": "Cornerstone College — Vancouver, BC, Canadá",
+      "educacion_1_fecha": "Sept 2024 - Sept 2025",
       "edu_2_grado": "Licenciatura en Comercio Internacional",
       "edu_2_escuela": "Universidad Tecmilenio — Veracruz, México",
+      "educacion_2_fecha": "Ago 2019 - May 2023",
 
       "hab_titulo": "Habilidades y Valores",
       "hab_idiomas": "Idiomas",
@@ -89,7 +91,7 @@ const resources = {
       
       "sobre_mi_titulo": "Get to know me",
       "sobre_mi_obj_titulo": "Professional Objective",
-      "sobre_mi_obj_desc": "I aim to add value in administrative, commercial, or marketing areas within a solid company. I am passionate about actively contributing to process improvement, executing logistics strategies, and strengthening commercial relationships to drive corporate growth.",
+      "sobre_mi_obj_desc": "International Trade graduate with hands-on experience in B2B commercial operations, end-to-end Order-to-Cash (O2C), purchasing, inventory control, and US–Mexico import compliance. Proficient in SAP, Oracle ERP, and Advanced Excel for billing reconciliation and executive KPI reporting. Complemented by a Web Development Diploma in Canada, bringing strong technical literacy to partner effectively with IT teams, streamline ERP workflows, and deliver accurate operational reporting.",
       "sobre_mi_pers_titulo": "On a personal level...",
       "sobre_mi_pers_desc": "I am a friendly and curious person who loves exploring, outdoor hiking, and trying new things. In my free time, I really enjoy running and staying active at the gym, listening to great music (and joining in on karaoke!), watching horror movies, and playing video games, with a strong preference for survival horror titles and multiplayer matches.",
       
@@ -123,8 +125,10 @@ const resources = {
       "edu_titulo": "Academic Background",
       "edu_1_grado": "Web Development Diploma",
       "edu_1_escuela": "Cornerstone College — Vancouver, BC, Canada",
+      "educacion_1_fecha": "Sept 2024 - Sept 2025",
       "edu_2_grado": "Bachelor in International Business",
       "edu_2_escuela": "Tecmilenio University — Veracruz, Mexico",
+      "educacion_2_fecha": "Aug 2019 - May 2023",
 
       "hab_titulo": "Skills & Values",
       "hab_idiomas": "Languages",

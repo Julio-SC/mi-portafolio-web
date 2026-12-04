@@ -289,10 +289,15 @@ function App() {
           <h2 style={{ borderBottom: '4px solid #FF7F50', paddingBottom: '15px', color: darkMode ? '#f8fafc' : '#002B5B', marginBottom: '40px', fontSize: '2.5rem' }}>{t('edu_titulo')}</h2>
           <div style={{ display: 'flex', gap: '30px', flexWrap: 'wrap' }}>
             {[1, 2].map((num) => (
-              <div key={num} className="hover-card animate-on-scroll" style={{ flex: '1 1 400px', backgroundColor: theme.bgSubCard, padding: '35px', borderRadius: '15px', borderTop: '6px solid #0077B6', borderLeft: `1px solid ${theme.border}`, borderRight: `1px solid ${theme.border}`, borderBottom: `1px solid ${theme.border}` }}>
-                <h3 style={{ color: theme.textPrimary, marginTop: 0, fontSize: '1.4rem' }}>{t(`edu_${num}_grado`)}</h3>
-                <p style={{ color: theme.textMuted, margin: 0, fontSize: '1.1rem' }}>{t(`edu_${num}_escuela`)}</p>
-              </div>
+              <div key={num} className="hover-card animate-on-scroll" style={{ flex: '1 1 400px', backgroundColor: theme.bgSubCard, padding: '30px', borderRadius: '15px', border: `1px solid ${theme.border}` }}>
+  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '15px' }}>
+    <h3 style={{ color: theme.textPrimary, marginTop: 0, fontSize: '1.4rem', flex: '1 1 200px' }}>{t(`edu_${num}_grado`)}</h3>
+    <span className="date-hover" style={{ color: '#FF7F50', fontWeight: 'bold', fontSize: '0.9rem', backgroundColor: darkMode ? '#1e293b' : '#fff', padding: '6px 14px', borderRadius: '20px', border: `1px solid ${theme.border}`, whiteSpace: 'nowrap' }}>
+      {t(`educacion_${num}_fecha`)}
+    </span>
+  </div>
+  <p style={{ color: theme.textMuted, margin: 0, fontSize: '1.1rem', marginTop: '15px' }}>{t(`edu_${num}_escuela`)}</p>
+</div>
             ))}
           </div>
         </section>
